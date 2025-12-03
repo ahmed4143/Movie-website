@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- css link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- bootstrap link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <!-- fontawesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!--?========> Google Fonts <========-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@200;300;400;500;600;700&family=Dosis:wght@200;300;400;500;600;700;800&family=Electrolize&display=swap" rel="stylesheet" />
+</head>
+<body class="body">
+    <!-- start navbar section -->
+    <main class="position-relative ">
+        <nav class="side-nav bg-black position-fixed start-0 top-0 nav-effect-beforeclick  px-5 vh-100 d-flex justify-content-between align-items-start flex-column z-3 " id="side-nav">
+            <div class="list overflow-hidden">
+                <ul class="list-unstyled p-0 m-0">
+                    <li class="pt-4"><a class="text-capitalize text-white fw-lighter text-decoration-none" href="">nowplaying</a></li>
+                    <li class="pt-4"><a class="text-capitalize text-white fw-lighter text-decoration-none" href="">popular</a></li>
+                    <li class="pt-4"><a class="text-capitalize text-white fw-lighter text-decoration-none" href="">toprated</a></li>
+                    <li class="pt-4"><a class="text-capitalize text-white fw-lighter text-decoration-none" href="">trending</a></li>
+                    <li class="pt-4"><a class="text-capitalize text-white fw-lighter text-decoration-none" href="">upcoming</a></li>
+                    <li class="pt-4"><a class="text-capitalize text-white fw-lighter text-decoration-none" href="">contact us</a></li>
+                </ul>
+            </div>
+            <div class="info py-4">
+                <div class="icons">
+                    <i class="fa-brands fa-facebook-f text-white"></i>
+                    <i class="fa-brands fa-twitter text-white"></i>
+                    <i class="fa-solid fa-globe text-white"></i>
+                </div>
+                <footer>
+                    <p class="text-white fw-medium">Copy Right @2025 Reserved <br>
+                    Created BY <a href="https://github.com/ahmed4143" class=" text-decoration-none text-danger">Ahmed Saleh</a></p>
+                </footer>
+            </div>
+        </nav>
+        <nav class="nav vh-100 bg-white z-3 start-0 top-0 position-fixed" style="width: 60px;" id="nav">
+            <div class="container d-flex flex-column justify-content-between align-items-center vh-100 p-3">
+                <div class="logo">
+                    <img src="./images/logo.png" class="w-75" alt="logo">
+                </div>
+                <div class="icon">
+                    <i class="fa-solid fa-list w-100" id="list-icon"></i>
+                </div>
+                <div class="access">
+                    <i class="fa-solid fa-globe"></i>
+                    <i class="fa-solid fa-share-nodes"></i>
+                </div>
+            </div>
+        </nav>
+        <!-- start navbar section -->
+        <!-- search input -->
+        <input type="text" class="w-50 rounded-pill form-control bg-transparent border-2 mx-auto shadow-none" id="search_input" placeholder="search" >
+        <!-- start cards -->
+        <section  class="cards mx-auto d-flex justify-content-between align-items-center w-75">
+            <div class="row g-4 mt-3 overflow-hidden d-flex justify-content-between align-items-center w-100 " id="row">
+                            
+            </div>
+        </section>
+        <!-- end cards -->
+        <!-- start contactus -->
+        <div class="contact-us w-100 position-relative">
+            <div class="container  " style="width: 100% ;">
+                <h1 class="text-white">Contact Us</h1>
+                <form action="" class="form form-control bg-transparent border-0 d-flex flex-wrap  justify-content-between align-items-center w-100">
+                    <div class="input w-50 position-relative border-0  text-white">
+                        <input type="text"  placeholder="Enter Your Name" id="name" class="name border-0 bg-transparent border-bottom mt-4 px-3 py-1 me-1 text-white" style="width:98%; "oninput="validate(name_regex,name_input)">
+                        <div class="error-msg d-none z-3 bg-danger rounded-2 " style="width: 230px;" id="error_msg">
+                            <i class="fa-solid fa-caret-up text-center text-white "></i>
+                            <div class="container bg-white d-flex justify-content-between w-100 rounded-2" style="width: 60%;">
+                                <div class="icon ">
+                                    <i class="fa-solid fa-exclamation text-black px-3 my-2 pt-1"></i>
+                                </div>
+                                <p class="my-2 text-black">please fill out this field</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="input w-50 position-relative">
+                        <input type="email" oninput="validate(email_regex,email_input)" placeholder="Enter Your email" id="email" class="email text-white border-0 bg-transparent border-bottom mt-4 px-3 py-1 me-1 " style="width:98%;">
+                        <div class="error-msg d-none z-3 bg-danger rounded-2 " style="width: 230px;" id="error_msg">
+                            <i class="fa-solid fa-caret-up text-center text-white "></i>
+                            <div class="container bg-white d-flex justify-content-between w-100 rounded-2" style="width: 60%;">
+                                <div class="icon ">
+                                    <i class="fa-solid fa-exclamation text-black px-3 my-2 pt-1"></i>
+                                </div>
+                                <p class="my-2 error_msg">please fill out this field</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="input w-50 position-relative">
+                        <input type="number" oninput="validate(phone_regex,phone_input)" placeholder="Enter Your phone" id="phone" class="phone text-white border-0 bg-transparent border-bottom mt-4 px-3 py-1 me-1 " style="width:98%;">
+                        <div class="error-msg d-none z-3 bg-danger rounded-2 " style="width: 230px;" id>
+                            <i class="fa-solid fa-caret-up text-center text-white "></i>
+                            <div class="container bg-white d-flex justify-content-between w-100 rounded-2" style="width: 60%;">
+                                <div class="icon ">
+                                    <i class="fa-solid fa-exclamation text-black px-3 my-2 pt-1"></i>
+                                </div>
+                                <p class="my-2 text-black">please fill out this field</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="input w-50 position-relative">
+                        <input type="number" oninput="validate(age_regex,age_input)" placeholder="Enter Your age" id="age" class="age text-white border-0 bg-transparent border-bottom mt-4 px-3 py-1 me-1 " style="width:98%;">
+                        <div class="error-msg d-none z-3 bg-danger rounded-2 " style="width: 230px;" id="error_msg">
+                            <i class="fa-solid fa-caret-up text-center text-white "></i>
+                            <div class="container bg-white d-flex justify-content-between w-100 rounded-2" style="width: 60%;">
+                                <div class="icon ">
+                                    <i class="fa-solid fa-exclamation text-black px-3 my-2 pt-1"></i>
+                                </div>
+                                <p class="my-2 text-black">please fill out this field</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="input w-50 position-relative">
+                        <input type="password" oninput="validate(password_rexgex,password_input)" placeholder="Enter Your password" id="password" class="password text-white border-0 bg-transparent border-bottom mt-4 px-3 py-1 me-1 " style="width:98%;">
+                        <p class="text-danger fs-6 d-none position-absolute">password must contain letters at least 8character</p>
+                    </div>
+                    <div class="input w-50 position-relative">
+                        <input type="password" placeholder="Re-Enter Your password" id="Re-password" class="Re-password text-white border-0 bg-transparent border-bottom mt-4 px-3 py-1 me-1 " style="width:98%;" oninput="validate_repassword()">
+                        <p class="text-danger fs-6 d-none position-absolute">password not match</p>
+                        
+                    </div>
+                </form>
+                <button class="rounded-2 mt-4 mb-3 fs-6 fw-light border-0 py-2 px-4 " type="button" id="submit_btn" >Submit</button>
+            </div>
+        </div>
+        <!-- <div class="error-msg d-none z-3 bg-danger position-relative rounded-2 " style="width: 230px;">
+            <i class="fa-solid fa-caret-up text-center text-white "></i>
+            <div class="container bg-white d-flex justify-content-between w-100 rounded-2" style="width: 60%;">
+                <div class="icon ">
+                    <i class="fa-solid fa-exclamation text-black px-3 my-3"></i>
+                </div>
+                <p class="my-2">please fill out this field</p>
+            </div>
+        </div> -->
+        <!-- end contactus -->
+    </main>
+    
+
+    <!-- js file -->
+    <script src="/js/index.js"></script>
+    <!-- bootstrap js links -->
+    <script src=".\\js\\bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
